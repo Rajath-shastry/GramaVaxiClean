@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_margin="8dp"
+    android:background="#FFFFFF"
+    android:elevation="4dp">
+
+    <!-- Animal Name -->
+
+    <TextView
+        android:id="@+id/txtName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Animal Name"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#2E7D32" />
+
+    <!-- Animal Type -->
+
+    <TextView
+        android:id="@+id/txtType"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Animal Type"
+        android:textSize="16sp"
+        android:textColor="#555555"
+        android:layout_marginTop="6dp" />
+
+    <!-- Owner -->
+
+    <TextView
+        android:id="@+id/txtOwner"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Owner"
+        android:textSize="15sp"
+        android:textColor="#777777"
+        android:layout_marginTop="4dp" />
+
+</LinearLayout>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <!-- App Name -->
+
+    <string name="app_name">Grama-Vaxi</string>
+
+    <!-- Login Screen -->
+
+    <string name="login_title">
+        Grama-Vaxi
+    </string>
+
+    <string name="login_subtitle">
+        Smart Livestock Healthcare App
+    </string>
+
+    <string name="username">
+        Username
+    </string>
+
+    <string name="password">
+        Password
+    </string>
+
+    <string name="login">
+        LOGIN
+    </string>
+
+    <!-- Dashboard -->
+
+    <string name="register_animal">
+        Register Animal
+    </string>
+
+    <string name="all_animals">
+        All Animals
+    </string>
+
+    <string name="vaccination_alerts">
+        Vaccination Alerts
+    </string>
+
+    <string name="disease_report">
+        Disease Report
+    </string>
+
+    <!-- Register Screen -->
+
+    <string name="animal_name">
+        Animal Name
+    </string>
+
+    <string name="animal_type">
+        Animal Type
+    </string>
+
+    <string name="owner_name">
+        Owner Name
+    </string>
+
+    <string name="village">
+        Village
+    </string>
+
+    <string name="save_animal">
+        Save Animal
+    </string>
+
+</resources>

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:label="Grama-Vaxi"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AppCompat.Light.DarkActionBar">
+
+        <!-- Splash Screen -->
+
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+
+            <intent-filter>
+
+                <action
+                    android:name="android.intent.action.MAIN" />
+
+                <category
+                    android:name="android.intent.category.LAUNCHER" />
+
+            </intent-filter>
+
+        </activity>
+
+        <!-- Login Screen -->
+
+        <activity
+            android:name=".LoginActivity"
+            android:exported="false" />
+
+        <!-- Main Dashboard -->
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+
+        <!-- Register Animal Screen -->
+
+        <activity
+            android:name=".RegisterAnimalActivity"
+            android:exported="false"
+            android:parentActivityName=".MainActivity" />
+
+        <!-- Animal Details Screen -->
+
+        <activity
+            android:name=".AnimalListActivity"
+            android:exported="false"
+            android:parentActivityName=".MainActivity" />
+
+        <!-- All Animals Screen -->
+
+        <activity
+            android:name=".AllAnimalsActivity"
+            android:exported="false"
+            android:parentActivityName=".MainActivity" />
+
+        <!-- Vaccine Screen -->
+
+        <activity
+            android:name=".VaccineActivity"
+            android:exported="false"
+            android:parentActivityName=".MainActivity" />
+
+        <!-- Disease Screen -->
+
+        <activity
+            android:name=".DiseaseActivity"
+            android:exported="false"
+            android:parentActivityName=".MainActivity" />
+
+    </application>
+
+</manifest>
